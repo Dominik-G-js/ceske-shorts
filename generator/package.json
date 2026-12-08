@@ -1,0 +1,14 @@
+{
+  "name": "ceske-shorts",
+  "version": "0.1.0",
+  "description": "Generátor scénářů krátkých animovaných videí s českým dabingem (rešerše, scenárista, dramaturg, měření slov) přes Claude API.",
+  "type": "module",
+  "bin": { "ceske-shorts": "bin/ceske-shorts.mjs" },
+  "exports": { ".": "./src/pipeline.mjs", "./scenar": "./src/scenar.mjs" },
+  "files": ["bin", "src"],
+  "scripts": { "test": "node --test test/test.mjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@anthropic-ai/sdk": "^1.16.0" },
+  "keywords": ["claude", "anthropic", "shorts", "tiktok", "scenar", "cestina", "slovencina", "video"],
+  "license": "MIT"
+}
